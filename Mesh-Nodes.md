@@ -12,4 +12,12 @@ Use `Object.AddtoGroup` with `list.map` to add them to a group.
 
 See example ImportMesh.dyn.
 
+### MeshFromPoints
+
+Create a FreeCAD Mesh from a list of Dynamo Points:
+
+![](https://raw.githubusercontent.com/infeeeee/DynFreeCAD/master/Screenshots/MeshFromMeshToolkit.png)
+
+See [MeshFromMeshToolkit.dyn](https://github.com/infeeeee/DynFreeCAD/blob/master/Examples/MeshFromMeshToolkit.dyn "MeshFromMeshToolkit.dyn") in the `Examples` folder.
+
 
