@@ -1,5 +1,3 @@
-# Set up Arch and Draft nodes
-
 To use Arch and Draft commands in Dynamo `ApiLoaderArch.dyn` have to be run instead of the regular `ApiLoader.dyn`.
 
 ## Prerequisites
@@ -40,6 +38,6 @@ echo import site>> python38._pth
 .\python .\Scripts\pip.exe install six
 ```
 
-## Useage
+## Usage
 
 If you installed this packages, open Dynamo, (restart if it's already open). Open `ApiLoaderArch.dyn`, you should get a FreeCAD API successfully loaded message. You can use Arch and Draft nodes from DynFreeCAD now.
