@@ -11,7 +11,7 @@ This is just an extract, from this tutorial.
 1. Download get-pip.py: [Installation - pip 20.2.4 documentation](https://pip.pypa.io/en/stable/installing/)
 2. Copy it to: `%localappdata%\python-3.8.3-embed-amd64`
 
-**Or** if you have curl installed, you can get it via cmd:
+**Or** if you have [curl ](https://curl.haxx.se/windows/)installed, you can get it via cmd:
 
 ```batch
 cd %localappdata%\python-3.8.3-embed-amd64

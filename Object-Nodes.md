@@ -1,38 +1,4 @@
-## Get
-
-You can find heere nodes which will **get** some information from FreeCAD Objects. 
-
-### Document
-
-Gets the FreeCAD document of the object.
-
-### GetPropertyValueByName
-
-Gets the value of a property of an object,
-
-### ID
-
-Gets the numberical ID of an object
-
-### Label
-
-Gets the Label of an object
-
-### Name
-
-Gets the immutable name property of an object.
-
-### Placement
-
-Gets the placement of an object. The base, rotation and matrix outputs are the same as the placement output, but separated for easier management.
-
-### Properties
-
-List all properties and property values of a FreeCAD object. Ouputs a dictionary, where the keys are the proprty names, values are the property values.
-
-## Set
-
-You can find here nodes which can add information to FreeCAD objects. Don't forget to save the document after your script run!
+## <img title="" src="./images/library-action.svg" alt="Action" width="20"> Action
 
 ### AddToGroup
 
@@ -64,4 +30,32 @@ Rotate a FreeCAD object around a Dynamo Point and a Dynamo vector. See [MoveRota
 
 Sets a property of a FreeCAD object. Check available properties with the Object.Get.GetPropertyValueByName or with Object.Get.Properties nodes. 
 
+## <img title="" src="./images/library-query.svg" alt="Query" width="20"> Query
 
+### Document
+
+Gets the FreeCAD document of the object.
+
+### GetPropertyValueByName
+
+Gets the value of a property of an object,
+
+### ID
+
+Gets the numberical ID of an object
+
+### Label
+
+Gets the Label of an object
+
+### Name
+
+Gets the immutable name property of an object.
+
+### Placement
+
+Gets the placement of an object. The base, rotation and matrix outputs are the same as the placement output, but separated for easier management.
+
+### Properties
+
+List all properties and property values of a FreeCAD object. Ouputs a dictionary, where the keys are the proprty names, values are the property values.

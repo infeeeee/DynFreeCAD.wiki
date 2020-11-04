@@ -1,8 +1,8 @@
 ![Document nodes](https://raw.githubusercontent.com/infeeeee/DynFreeCAD/master/Screenshots/Documents.png)
 
-## Document
+## <img title="" src="./images/library-create.svg" alt="Create" width="20"> Create
 
-This category contains the most important document nodes.
+Create or open FreeCAD documents
 
 ### NewDocument
 
@@ -18,17 +18,7 @@ Start with this or with NewDocument. This loads the FreeCAD library to Dynamo, s
 
 To the FreeCADbinPath node connect the path of the `bin` directory of your FreeCAD installation. You have to find FreeCAD.pyd in this folder. 
 
-### SaveAs
-
-Saves the document to a path. You can use the path from Document.FileName to save the file to the same location. Be careful, this node overwrites without a question!
-
-## Manage
-
-### ActiveDocument
-
-Connect a Boolean node to update this node in automatic mode. It will update even if changed to `true` or `false`.
-
-Only use this node if you are working with multiple documents. Otherways use the output of the OpenDocument and CloseDocument nodes. 
+## <img title="" src="./images/library-action.svg" alt="Action" width="20"> Action
 
 ### CloseAllDocuments
 
@@ -36,29 +26,33 @@ Only runs if you connect a boolean `true` to the `run` connector. By default it'
 
 ### CloseDocument
 
-Connect a document to close it. 
-
-### ListDocuments
-
-The output is a dictionary, where the key is the name and the value is the document
-
-Connect a Boolean node to update this node in automatic mode. It will update even if changed to `true` or `false`.
-
-Only use this node if you are working with multiple documents. Otherways use the output of the OpenDocument and CloseDocument nodes. 
+Connect a document to close it.
 
 ### Recompute
 
 Recompute document, F5 in FreeCAD
 
+### SaveAs
+
+Saves the document to a path. You can use the path from Document.FileName to save the file to the same location. Be careful, this node overwrites without a question!
+
 ### SetActiveDocument
 
-Use this node with ListDocuments as in the example and in the screenshots. 
+Use this node with ListDocuments as in the example and in the screenshots.
+
+Only use this node if you are working with multiple documents. Otherways use the output of the OpenDocument and CloseDocument nodes.
+
+## <img title="" src="./images/library-query.svg" alt="Query" width="20"> Query
+
+### ActiveDocument
+
+Connect a Boolean node to update this node in automatic mode. It will update even if changed to `true` or `false`.
 
 Only use this node if you are working with multiple documents. Otherways use the output of the OpenDocument and CloseDocument nodes. 
 
-## Objects
+### FileName
 
-List all objects from a FreeCAD document
+Returns the full path of a FreeCAD document. Same as the FileName property in FreeCAD.
 
 ### FindAllObjects
 
@@ -72,13 +66,13 @@ Get an object by name. Remember, name, not label! Name is not visible by default
 
 List all objects, their names and their labels in a document, without hierarchy.
 
-## Properties
+### ListDocuments
 
-Properties of FreeCAD documents
+The output is a dictionary, where the key is the name and the value is the document
 
-### FileName
+Connect a Boolean node to update this node in automatic mode. It will update even if changed to `true` or `false`.
 
-Returns the full path of a FreeCAD document. Same as the FileName property in FreeCAD.
+Only use this node if you are working with multiple documents. Otherways use the output of the OpenDocument and CloseDocument nodes. 
 
 ### Name
 

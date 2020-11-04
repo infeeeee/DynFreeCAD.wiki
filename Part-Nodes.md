@@ -1,3 +1,5 @@
+## <img title="" src="./images/library-create.svg" alt="Create" width="20"> Create
+
 ### Cube
 
 Creates a prt primitive cube.
