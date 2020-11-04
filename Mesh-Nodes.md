@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [<img title="" src="./images/library-create.svg" alt="Create" width="20"> Create](#img-title-srcimageslibrary-createsvg-altcreate-width20-create)
+  - [Cube](#cube)
+  - [Insert](#insert)
+  - [MeshFromPoints](#meshfrompoints)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## <img title="" src="./images/library-create.svg" alt="Create" width="20"> Create
 
 ### Cube

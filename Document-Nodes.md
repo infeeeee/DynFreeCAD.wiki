@@ -1,3 +1,29 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [<img title="" src="./images/library-create.svg" alt="Create" width="20"> Create](#img-title-srcimageslibrary-createsvg-altcreate-width20-create)
+  - [NewDocument](#newdocument)
+  - [OpenDocument](#opendocument)
+- [<img title="" src="./images/library-action.svg" alt="Action" width="20"> Action](#img-title-srcimageslibrary-actionsvg-altaction-width20-action)
+  - [CloseAllDocuments](#closealldocuments)
+  - [CloseDocument](#closedocument)
+  - [Recompute](#recompute)
+  - [SaveAs](#saveas)
+  - [SetActiveDocument](#setactivedocument)
+- [<img title="" src="./images/library-query.svg" alt="Query" width="20"> Query](#img-title-srcimageslibrary-querysvg-altquery-width20-query)
+  - [ActiveDocument](#activedocument)
+  - [FileName](#filename)
+  - [FindAllObjects](#findallobjects)
+  - [GetObjectByName](#getobjectbyname)
+  - [ListAllObjects](#listallobjects)
+  - [ListDocuments](#listdocuments)
+  - [Name](#name)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ![Document nodes](https://raw.githubusercontent.com/infeeeee/DynFreeCAD/master/Screenshots/Documents.png)
 
 ## <img title="" src="./images/library-create.svg" alt="Create" width="20"> Create

@@ -1,3 +1,26 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [<img title="" src="./images/library-action.svg" alt="Action" width="20"> Action](#img-title-srcimageslibrary-actionsvg-altaction-width20-action)
+  - [AddToGroup](#addtogroup)
+  - [Move](#move)
+  - [MoveByVector](#movebyvector)
+  - [RemoveObject](#removeobject)
+  - [Rotate](#rotate)
+  - [RotateByVectorAndPoint](#rotatebyvectorandpoint)
+  - [SetPropertyByName](#setpropertybyname)
+- [<img title="" src="./images/library-query.svg" alt="Query" width="20"> Query](#img-title-srcimageslibrary-querysvg-altquery-width20-query)
+  - [Document](#document)
+  - [GetPropertyValueByName](#getpropertyvaluebyname)
+  - [ID](#id)
+  - [Label](#label)
+  - [Name](#name)
+  - [Placement](#placement)
+  - [Properties](#properties)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## <img title="" src="./images/library-action.svg" alt="Action" width="20"> Action
 
 ### AddToGroup

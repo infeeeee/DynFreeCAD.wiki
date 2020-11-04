@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Prerequisites](#prerequisites)
+  - [1. Install pip](#1-install-pip)
+  - [2. Install PySide2](#2-install-pyside2)
+  - [3. Install six](#3-install-six)
+- [Usage](#usage)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 To use Arch and Draft commands in Dynamo `ApiLoaderArch.dyn` have to be run instead of the regular `ApiLoader.dyn`.
 
 ## Prerequisites
